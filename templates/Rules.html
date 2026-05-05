@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='CSS_Rules.css') }}">
+        <link href='https://fonts.googleapis.com/css?family=Bangers' rel='stylesheet'>
+        <link href='https://fonts.googleapis.com/css?family=Nunito' rel='stylesheet'>
+        <title>JOJO</title>
+    </head>
+    <body>
+
+    <header>
+    <div class="nav_Left">
+        <button class="Play" onclick=window.location.href="/Play">Play</button>
+    </div>
+    <a href="/" class="Titre">Jojodle</a>
+    <div class="nav_Right">
+        <a class="nav_Link" href=""><img class="nav_IMG1" src="{{ url_for('static', filename='leaderboard.png') }}"></a>
+        <a class="nav_Link" href="/Rules"><img class="nav_IMG2" src="{{ url_for('static', filename='rules.png') }}"></a>
+        <a class="nav_Link" href="/Connexion"><img class="nav_IMG3" src="{{ url_for('static', filename='profil.png') }}"></a>
+    </div>
+    </header>
+
+    <section>
+        <article class="HomePage">
+
+            <h1 class="HomeT">
+                🇫🇷 Voici les regles 🇫🇷</span>
+            </h1>
+
+            <p class="Intro">
+                
+            </p>
+        </article>
+
+        <article>
+            <h1 class="HomeT">
+                🇫🇷 Conditions d'utilisation de Jojodle 🇫🇷 <br>
+                Bienvenue sur Jojodle, un jeu de devinette basé sur les personnages de l'animé "Jojo's Bizarre Adventure". <br>
+            </h1>
+
+            <p class="Intro">
+                En utilisant ce site, vous acceptez les conditions suivantes : <br>
+                <strong>Utilisation personnelle :</strong> Ce jeu est destiné à un usage personnel et non commercial. <br>
+                Ce jeu s'est inspiré de "LoLdle" ainsi que de "Valdle". Vous ne devez pas reproduire, distribuer ou exploiter le contenu sans autorisation. <br><!-- Strong pour mettre évidence (en gras) -->
+                <strong>Propriété intellectuelle :</strong> Tous les droits sur "Jojo's Bizarre Adventure" appartiennent à leurs détenteurs respectifs (Hirohiko Araki, David Production, etc.). <br>
+                Ce site est un hommage non officiel et ne prétend pas à la propriété des œuvres originales. <br>
+                <strong>Responsabilité :</strong> Nous ne sommes pas responsables des dommages indirects ou des pertes de données liées à l'utilisation du site. <br>
+                Utilisez-le à vos risques et périls. <br>
+                <strong>Confidentialité :</strong> Aucune donnée personnelle n'est collectée sans consentement. <br>
+                <strong>Modifications :</strong> Ces conditions peuvent être mises à jour à tout moment. <br>
+                Il est de votre responsabilité de les consulter régulièrement. <br>
+            </p>
+
+            <h1 class="HomeT">
+                🇬🇧 Jojodle Terms of Service 🇺🇸 <br>
+                Welcome to Jojodle, a guessing game based on characters from the anime "Jojo's Bizarre Adventure". <br>
+            </h1>
+
+            <p class="Intro">
+                By using this site, you accept the following terms : <br>
+                <strong>Personal Use:</strong> This game is intended for personal and non-commercial use. <br>
+                This game was inspired by "LoLdle" and "Valdle". You must not reproduce, distribute or exploit the content without authorization. <br>
+                <strong>Intellectual Property:</strong> All rights to "Jojo's Bizarre Adventure" belong to their respective holders (Hirohiko Araki, David Production, etc.). <br>
+                This site is an unofficial tribute and does not claim ownership of the original works. <br>
+                <strong>Liability:</strong> We are not responsible for indirect damages or data loss related to the use of the site. Use it at your own risk. <br>
+                <strong>Privacy:</strong> No personal data is collected without consent. <br>
+                <strong>Modifications:</strong> These terms may be updated at any time. <br>
+                It is your responsibility to review them regularly. <br>
+            </p>
+
+        </article>
+    </section>
+
+    <footer>
+        Jojodle - 2026 (Jojo's Bizarre Adventure Encyclopedia) 
+    </footer>
+
+    </body>
+
+</html>

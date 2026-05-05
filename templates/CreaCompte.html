@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='CSS_CreaCompte.css') }}">
+        <link href='https://fonts.googleapis.com/css?family=Bangers' rel='stylesheet'>
+        <link href='https://fonts.googleapis.com/css?family=Nunito' rel='stylesheet'>
+        <title>JOJO</title>
+    </head>
+    <body>
+
+    <header>
+    <div class="nav_Left">
+        <button class="Play">Play</button>
+    </div>
+    <a href="/" class="Titre">Jojodle</a>
+    <div class="nav_Right">
+        <a class="nav_Link" href=""><img class="nav_IMG1" src="{{ url_for('static', filename='leaderboard.png') }}"></a>
+        <a class="nav_Link" href="/Rules"><img class="nav_IMG2" src="{{ url_for('static', filename='rules.png') }}"></a>
+        <a class="nav_Link" href="/Connexion"><img class="nav_IMG3" src="{{ url_for('static', filename='profil.png') }}"></a>
+    </div>
+    </header>
+
+        <section>
+            <br>
+        <article>
+
+        <fieldset>
+            <legend>
+                Crée un compte
+            </legend>
+            <form action="" method="POST">
+                <div class='form'>
+                <label>Login: </label>
+                <input type="text" name="login" placeholder="ex:Jean" required><br>
+                </div>
+                <div class='form'>
+                <label>Mot de passe: </label>
+                <input type="password" name="password" placeholder="12 caractères minimum" required pattern= "(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[#?!@$%^&*_+\-]).{12,}" title="12 caractères minimum dont au moins 1 majuscule, 1 minuscule, 1 chiffre et 1 symbole parmi #?!@$%^&*-_+"><br>
+                </div>
+                <div class='form'>
+                <label>Confirmer le mot de passe: </label>
+                <input type="password" name="password_verif" placeholder="12 caractères minimum" required pattern= "(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[#?!@$%^&*_+\-]).{12,}" title="12 caractères minimum dont au moins 1 majuscule, 1 minuscule, 1 chiffre et 1 symbole parmi #?!@$%^&*-_+"><br>
+                </div>
+                <input class='inscription' type="submit" value='Inscrivez-vous'/>
+            </form>
+        </fieldset>
+
+        </article>
+    </section>
+
+    </body>
+
+</html>

@@ -1,0 +1,190 @@
+body
+{
+    margin: 0%;
+    padding: 0%;
+    background-color: #F7F0E5;
+}
+
+header
+{
+    display: flex;
+    align-items: center;
+    background-color: #333333;
+    border-radius: 0px 0px 10px 10px;
+}
+
+.Titre
+{
+    text-decoration: none;
+    margin: 0px;
+    padding: 5px;
+    font-family: Bangers;
+    background-image: linear-gradient(to bottom, #EB008B, white);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: 50px;
+}
+
+.Play
+{
+    display: block;
+    border: 2px;
+    width: 50px;
+    height: 40px;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: rgb(116, 236, 35);
+    box-shadow: 3px 3px 3px rgb(88, 88, 88);
+    transition-property: height, width, background-color;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.Play:hover
+{
+    width: 55px;
+    height: 45px;
+    background-color: rgb(0, 255, 106);
+    cursor: pointer;
+}
+
+.nav_Link
+{
+    width: 55px;
+    height: 55px;
+    margin: 2px;
+}
+
+.nav_IMG1
+{
+    margin: 0px;
+    width: 50px;
+    height: 50px;
+    transition-property: width, height;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.nav_IMG1:hover
+{
+    width: 55px;
+    height: 55px; 
+}
+
+.nav_IMG2
+{
+    width: 50px;
+    height: 50px;
+    transition-property: width, height;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.nav_IMG2:hover
+{
+    width: 55px;
+    height: 55px;
+}
+
+.nav_IMG3
+{
+    width: 50px;
+    height: 50px;
+    transition-property: width, height;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.nav_IMG3:hover
+{
+    width: 55px;
+    height: 55px;
+}
+
+
+.nav_Left , .nav_Right
+{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    margin: 10px;
+}
+
+.nav_Right
+{
+    justify-content: right;
+    gap: 10px;
+}
+
+.Input_space
+{
+    display: flex;
+    align-items: center;
+    background-color: #f4f4f4;
+    border-radius: 20px;
+    padding: 8px;
+    margin: 10px;
+    margin-right: 100px;
+    margin-left: 100px;
+}
+
+.Input_space:hover
+{
+    box-shadow: #999999 0px 3px 3px;
+}
+
+.Search
+{
+    width: 40px;
+    padding-left: 8px;
+}
+
+.search_icone
+{
+    width: 40px;
+    position: relative;
+    top: 2px;
+}
+
+.Input
+{
+    width: 100%;
+    font-size: 18px;
+    font-family: Bangers;
+    padding: 15px;
+    outline: 0;
+    border: none;
+    background-color: #f4f4f4;
+}
+
+.input:focus
+{
+    box-shadow: #999999 0px 3px 3px;
+}
+
+.Table
+{
+    text-align: center;
+    border: 1px solid darkgray;
+    border-collapse: collapse;
+    padding: 5px;
+    width: 75%;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 3px 3px 3px rgb(88, 88, 88);
+    font-family: Nunito;
+    th{padding: 10px;}
+}
+
+footer
+{
+    text-align: center;
+    font-family: Nunito;
+    font-style: italic;
+    background-color: #333333;
+}

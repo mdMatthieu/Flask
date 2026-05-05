@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='CSS_Index.css') }}">
+        <link href='https://fonts.googleapis.com/css?family=Bangers' rel='stylesheet'>
+        <link href='https://fonts.googleapis.com/css?family=Nunito' rel='stylesheet'>
+        <title>JOJO</title>
+    </head>
+    <body>
+
+    <header>
+    <div class="nav_Left">
+        <button class="Play" onclick=window.location.href="/Play">Play</button>
+    </div>
+    <a href="/" class="Titre">Jojodle</a>
+    <div class="nav_Right">
+        <a class="nav_Link" href=""><img class="nav_IMG1" src="{{ url_for('static', filename='leaderboard.png') }}"></a>
+        <a class="nav_Link" href="/Rules"><img class="nav_IMG2" src="{{ url_for('static', filename='rules.png') }}"></a>
+        <a class="nav_Link" href="/Connexion"><img class="nav_IMG3" src="{{ url_for('static', filename='profil.png') }}"></a>
+    </div>
+    </header>
+
+    <section>
+        <article class="HomePage">
+            <img class="banner" src="{{ url_for('static', filename='JJBA_BANNER.jpg') }}">
+
+            <h1 class="HomeT">
+                <span class="Emoji">🇫🇷</span> Bienvenue sur Jojodle <span class="Emoji">🇫🇷</span>
+            </h1>
+
+            <p class="Intro">
+                Jojodle est un petit jeu sur l'univers de "JoJo's Bizarre Adventure" où le but est de trouver le personnage correspondant qui est choisi aléatoirement, <br>
+                pour plus d'informations veuillez vous reférer à la page des <a class="rules" href="/Rules">règles</a>. <br>
+                <br>
+                Voici la liste des parties consernées qui peuvent être sélectionnées: <br>
+                        <span class="Part1">Part 1: Phantom Blood</span><br>
+                        <span class="Part2">Part 2: Battle Tendency</span><br>
+                        <span class="Part3">Part 3: Stardust Crusaders</span><br>
+                        <span class="Part4">Part 4: Diamond is Umbreakeble</span><br>
+                        <span class="Part5">Part 5: Golden Wind</span><br>
+                        <span class="Part6">Part 6: Stone Ocean</span><br>
+                        <span class="Part7">Part 7: Steel Ball Run</span><br>
+                        <span class="Part8">Part 8: Jojolion</span><br>
+            </p>
+
+            <h1 class="HomeT">
+                🇬🇧 Welcome to Jojodle 🇺🇸
+            </h1>
+
+            <p class="Intro">
+                Jojodle is a minigame in "Jojo's Bizarre Adventure"'s universe where the goal is to find the matching character chosen randomly,<br>
+                for more informations, go to the <a class="rules" href="/Rules">rules</a> page.
+                <br>
+                Here's the list of parts that can be selected: <br>
+                        <span class="Part1">Part 1: Phantom Blood</span><br>
+                        <span class="Part2">Part 2: Battle Tendency</span><br>
+                        <span class="Part3">Part 3: Stardust Crusaders</span><br>
+                        <span class="Part4">Part 4: Diamond is Umbreakeble</span><br>
+                        <span class="Part5">Part 5: Golden Wind</span><br>
+                        <span class="Part6">Part 6: Stone Ocean</span><br>
+                        <span class="Part7">Part 7: Steel Ball Run</span><br>
+                        <span class="Part8">Part 8: Jojolion</span><br>
+            </p>
+        </article>
+    </section>
+
+    <footer>
+        Jojodle - 2026 (Jojo's Bizarre Adventure Encyclopedia) 
+    </footer>
+
+    </body>
+
+</html>

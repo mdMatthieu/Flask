@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='CSS_Play.css') }}">
+        <link href='https://fonts.googleapis.com/css?family=Bangers' rel='stylesheet'>
+        <link href='https://fonts.googleapis.com/css?family=Nunito' rel='stylesheet'>
+        <title>JOJO</title>
+    </head>
+    <body>
+
+    <header>
+    <div class="nav_Left">
+        <button class="Play">Play</button>
+    </div>
+    <a href="/" class="Titre">Jojodle</a>
+    <div class="nav_Right">
+        <a class="nav_Link" href=""><img class="nav_IMG1" src="{{ url_for('static', filename='leaderboard.png') }}"></a>
+        <a class="nav_Link" href="/Rules"><img class="nav_IMG2" src="{{ url_for('static', filename='rules.png') }}"></a>
+        <a class="nav_Link" href="/Connexion"><img class="nav_IMG3" src="{{ url_for('static', filename='profil.png') }}"></a>
+    </div>
+    </header>
+
+    <section>
+        <article>
+            <div class="Input_space">
+                <label class="Search">
+                    <img class="search_icone" src="{{ url_for('static', filename='search.png') }}">
+                </label>
+                <input class="Input" type="text" id="seach" placeholder="Search...">
+            </div>
+                <table class="Table" id="personTable">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Stand</th>
+                        <th>Gender</th>
+                        <th>Affiliation</th>
+                        <th>Stand type</th>
+                        <th>Part</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+        </article>
+        <script src="{{ url_for('static', filename='JS_Play.js') }}"></script>
+    </section>
+
+    </body>
+
+</html>

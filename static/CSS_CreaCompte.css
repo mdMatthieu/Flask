@@ -1,0 +1,203 @@
+body
+{
+    margin: 0%;
+    padding: 0%;
+    background-color: #F7F0E5;
+}
+
+header
+{
+    display: flex;
+    align-items: center;
+    background-color: #333333;
+    border-radius: 0px 0px 10px 10px;
+}
+
+.Titre
+{
+    text-decoration: none;
+    margin: 0px;
+    padding: 5px;
+    font-family: Bangers;
+    background-image: linear-gradient(to bottom, #EB008B, white);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: 50px;
+}
+
+.Play
+{
+    display: block;
+    border: 2px;
+    width: 50px;
+    height: 40px;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: rgb(116, 236, 35);
+    box-shadow: 3px 3px 3px rgb(88, 88, 88);
+    transition-property: height, width, background-color;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.Play:hover
+{
+    width: 55px;
+    height: 45px;
+    background-color: rgb(0, 255, 106);
+    cursor: pointer;
+}
+
+.nav_Link
+{
+    width: 55px;
+    height: 55px;
+    margin: 2px;
+}
+
+.nav_IMG1
+{
+    margin: 0px;
+    width: 50px;
+    height: 50px;
+    transition-property: width, height;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.nav_IMG1:hover
+{
+    width: 55px;
+    height: 55px; 
+}
+
+.nav_IMG2
+{
+    width: 50px;
+    height: 50px;
+    transition-property: width, height;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.nav_IMG2:hover
+{
+    width: 55px;
+    height: 55px;
+}
+
+.nav_IMG3
+{
+    width: 50px;
+    height: 50px;
+    transition-property: width, height;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.nav_IMG3:hover
+{
+    width: 55px;
+    height: 55px;
+}
+
+
+.nav_Left , .nav_Right
+{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    margin: 10px;
+}
+
+.nav_Right
+{
+    justify-content: right;
+    gap: 10px;
+}
+
+.banner
+{
+    display: block;
+    width: 100%;
+    height: 250px;
+}
+
+.form
+{
+    position: relative;
+}
+
+fieldset
+{
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+    background-color: white;
+}
+
+label
+{
+    display: block;
+    margin: 3px;
+    font-size: 13px;
+    font-style: italic;
+    margin-left: 15%;
+    position: absolute;
+    left: 5px;
+    top: 0px;
+    padding: 0 4px;
+    background-color: white;
+    transform:translateY(-70%);
+}
+
+input[type=text],[type=password]
+{
+    display: block;
+    text-indent: 13px;
+    width: 70%;
+    height: 40px;
+    border: 1px solid rgb(107, 107, 107);
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+input[type=text]:focus,[type=password]:focus
+{
+    outline: none;
+    box-shadow: 3px 3px 3px rgb(88, 88, 88);
+}
+
+.inscription
+{
+    display: block;
+    text-align: center;
+    border: 2px;
+    border-radius: 20px;
+    width: 72%;
+    height: 35px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 7px;
+    padding: 3px;
+    box-shadow: 3px 3px 3px rgb(88, 88, 88);
+    transition-property: height, width, background-color;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.inscription:hover
+{
+    width: 74%;
+    height: 40px;
+    background-color: rgb(2, 255, 107);
+    cursor: pointer;
+}

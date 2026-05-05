@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='CSS_Connexion.css') }}">
+        <link href='https://fonts.googleapis.com/css?family=Bangers' rel='stylesheet'>
+        <link href='https://fonts.googleapis.com/css?family=Nunito' rel='stylesheet'>
+        <title>JOJO</title>
+    </head>
+    <body>
+
+    <header>
+    <div class="nav_Left">
+        <button class="Play">Play</button>
+    </div>
+    <a href="/" class="Titre">Jojodle</a>
+    <div class="nav_Right">
+        <a class="nav_Link" href=""><img class="nav_IMG1" src="{{ url_for('static', filename='leaderboard.png') }}"></a>
+        <a class="nav_Link" href="/Rules"><img class="nav_IMG2" src="{{ url_for('static', filename='rules.png') }}"></a>
+        <a class="nav_Link" href="/Connexion"><img class="nav_IMG3" src="{{ url_for('static', filename='profil.png') }}"></a>
+    </div>
+    </header>
+
+        <section>
+            <br>
+        <article>
+            <fieldset>
+            <legend>Connexion</legend>
+            <form action="" method="POST">
+                <div class='form'>
+                <label>Login</label>
+                <input type="text" name="login" placeholder="Entrez votre login..." autofocus required><br>
+                </div>
+                <div class='form'>
+                <label>Mot de passe</label>
+                <input type="password" name="password" placeholder="Entrez votre mot de passe..." required><br>
+                <input class='connexion' type="submit" value="Se connecter"/>
+                </div>
+                <button class='creacompte' onclick=window.location.href="/CreateCompte">Crée un compte</button>
+            </form>
+        </fieldset>
+
+
+        </article>
+    </section>
+
+    </body>
+
+</html>
